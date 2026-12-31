@@ -1,7 +1,7 @@
 pipeline{
     agent any
     tools {
-        nodejs 'NodeJS-26'
+        nodejs 'Node 26.15.1'
     }
     stages{
         stage("Checkout"){
