@@ -4,6 +4,14 @@ pipeline{
         nodejs 'Node 26.15.1'
     }
     stages{
+        stage("Verify Node") {
+            steps {
+                sh 'echo $PATH'
+                sh 'which node'
+                sh 'node --version'
+                sh 'npm --version'
+            }
+        }
         stage("Checkout"){
             steps{
                 echo "Checking out eventhub frontend"
